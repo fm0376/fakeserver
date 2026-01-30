@@ -1,0 +1,11 @@
+{
+  "diaries": [
+    {
+      "id": 1,
+      "title": "Journal de voyage",
+      "entries": [
+        { "id": 1, "title": "Jour 1", "text": "Arrivée à Paris", "date": "2026-01-30" }
+      ]
+    }
+  ]
+}
